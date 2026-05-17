@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Week 2: Inference & Phrasal Verbs | C1 Killer Study Note</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            background: #f4f6f9;
+            color: #1a2a3a;
+            line-height: 1.7;
+            padding: 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+        }
+        header {
+            background: linear-gradient(135deg, #1a2a3a 0%, #2c3e50 100%);
+            color: white;
+            padding: 40px 30px 30px;
+            text-align: center;
+            position: relative;
+        }
+        header h1 {
+            font-size: 2.4rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+        header .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+        .thai-flag {
+            font-size: 1.8rem;
+        }
+        .accent-line {
+            width: 80px;
+            height: 4px;
+            background: #ff6b6b;
+            margin: 15px auto 0;
+            border-radius: 2px;
+        }
+        section {
+            padding: 30px;
+            border-bottom: 1px solid #e9ecef;
+        }
+        h2 {
+            font-size: 1.8rem;
+            color: #1a2a3a;
+            margin-bottom: 20px;
+            border-left: 5px solid #ff6b6b;
+            padding-left: 15px;
+        }
+        h3 {
+            font-size: 1.4rem;
+            color: #2c3e50;
+            margin: 20px 0 10px;
+        }
+        .definition-box {
+            background: #f0f4ff;
+            border-left: 5px solid #1a2a3a;
+            padding: 15px 20px;
+            border-radius: 8px;
+            margin: 15px 0;
+        }
+        .thai-alert {
+            background: #fff9e6;
+            border: 1px solid #ffd666;
+            border-left: 6px solid #ffb300;
+            padding: 15px 20px;
+            border-radius: 8px;
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin: 20px 0;
+        }
+        .thai-alert .flag {
+            font-size: 2rem;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 0.95rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+        }
+        th {
+            background: #1a2a3a;
+            color: white;
+            padding: 12px 10px;
+            text-align: left;
+            font-weight: 600;
+        }
+        td {
+            padding: 10px;
+            border-bottom: 1px solid #e9ecef;
+            vertical-align: top;
+        }
+        tr:nth-child(even) td {
+            background: #f8f9fa;
+        }
+        .inference-ladder {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin: 25px 0;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .ladder-step {
+            background: #1a2a3a;
+            color: white;
+            padding: 15px 20px;
+            border-radius: 8px;
+            flex: 1 1 150px;
+            text-align: center;
+            font-weight: bold;
+            position: relative;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        .ladder-arrow {
+            font-size: 2rem;
+            color: #ff6b6b;
+            font-weight: bold;
+        }
+        .distractor-card {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        .dist-type {
+            background: white;
+            border-radius: 10px;
+            padding: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+            border-left: 5px solid #ff6b6b;
+        }
+        .dist-type h4 {
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .idea-flowchart {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin: 20px 0;
+        }
+        .idea-step {
+            background: #eef2ff;
+            border: 2px solid #1a2a3a;
+            padding: 12px 18px;
+            border-radius: 30px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .idea-arrow-symbol {
+            font-size: 1.8rem;
+            color: #ff6b6b;
+        }
+        .passage-box {
+            background: #fefefe;
+            border: 2px solid #1a2a3a;
+            padding: 20px;
+            border-radius: 10px;
+            font-style: italic;
+            margin: 20px 0;
+        }
+        .timer-box {
+            background: #1a2a3a;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 30px;
+            display: inline-block;
+            font-weight: bold;
+            font-size: 1.4rem;
+            margin: 15px 0;
+        }
+        .quiz-section {
+            display: none;
+        }
+        .mcq-card {
+            background: white;
+            border: 1px solid #dee2e6;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+        }
+        .mcq-card h4 {
+            margin-bottom: 12px;
+            color: #1a2a3a;
+        }
+        .options label {
+            display: block;
+            margin: 8px 0;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+        .options input {
+            margin-right: 8px;
+        }
+        .btn {
+            background: #ff6b6b;
+            border: none;
+            color: white;
+            padding: 14px 30px;
+            font-size: 1.1rem;
+            border-radius: 40px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.2s;
+            margin: 10px 5px;
+        }
+        .btn:hover {
+            background: #e55a5a;
+            transform: translateY(-2px);
+        }
+        .btn-outline {
+            background: transparent;
+            border: 2px solid #1a2a3a;
+            color: #1a2a3a;
+        }
+        .report-preview {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+        .score-circle {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background: #1a2a3a;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            font-weight: bold;
+            margin: 10px auto;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #6c757d;
+        }
+        @media (max-width: 600px) {
+            .inference-ladder, .idea-flowchart {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            .ladder-arrow, .idea-arrow-symbol {
+                transform: rotate(90deg);
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <header>
+        <h1>C1 Inference & Phrasal Verbs</h1>
+        <div class="subtitle">
+            <span class="thai-flag">🇹🇭</span> Your Test‑Day Edge · Week 2 Killer Study Note
+        </div>
+        <div class="accent-line"></div>
+    </header>
+
+    <!-- STUDY NOTE CONTENT (15-min read) -->
+    <section id="study-note">
+        <h2>🎯 Learning Objectives</h2>
+        <ul style="font-size:1.1rem; margin-left:20px;">
+            <li>Master 30 key academic phrasal verbs</li>
+            <li>Decode implicit meaning with the <strong>Inference Ladder</strong></li>
+            <li>Destroy distractors using the <strong>IDEA protocol</strong></li>
+            <li>Apply everything under real test pressure</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>📘 What Is a Phrasal Verb?</h2>
+        <div class="definition-box">
+            <p><strong>Verb + Particle</strong> (preposition/adverb) with an idiomatic meaning.<br>
+            <em>carry out</em> = conduct, <em>point out</em> = indicate.</p>
+        </div>
+        <h3>Types</h3>
+        <table>
+            <tr><th>Type</th><th>Example</th><th>Note</th></tr>
+            <tr><td>Transitive</td><td>carry out <strong>a study</strong></td><td>Needs object</td></tr>
+            <tr><td>Intransitive</td><td>The plan <strong>fell through</strong></td><td>No object</td></tr>
+            <tr><td>Separable</td><td>put <strong>the meeting</strong> off / put off the meeting</td><td>Object can split verb</td></tr>
+            <tr><td>Inseparable</td><td>look after <strong>someone</strong></td><td>Never separate</td></tr>
+        </table>
+        <h3>⚠️ Grammar Trap: Object Placement</h3>
+        <div class="thai-alert">
+            <span class="flag">🚨</span>
+            <div>Pronoun objects <strong>must</strong> go between verb and particle: <br>
+            ✅ <em>She put <strong>it</strong> off.</em> &nbsp;&nbsp; ❌ <em>She put off it.</em> <br>
+            Long noun phrases can go after: <em>put forward a controversial new proposal.</em></div>
+        </div>
+    </section>
+
+    <section>
+        <h2>🇹🇭 Thai‑Speaker Alert</h2>
+        <div class="thai-alert">
+            <span class="flag">🇹🇭</span>
+            <div><strong>Stop translating word‑for‑word!</strong> Common mistakes:</div>
+        </div>
+        <table>
+            <tr><th>Thai thought</th><th>Student mistake</th><th>Correct phrasal verb</th></tr>
+            <tr><td>ดำเนินการ = do</td><td>do a survey</td><td><strong>carry out</strong> a survey</td></tr>
+            <tr><td>ชี้ให้เห็น = point</td><td>point the error</td><td><strong>point out</strong> the error</td></tr>
+            <tr><td>เกิดขึ้นจาก = come from</td><td>come from the problem</td><td><strong>account for</strong> the problem</td></tr>
+            <tr><td>นำเสนอ = present</td><td>present an idea</td><td><strong>put forward</strong> an idea</td></tr>
+            <tr><td>ตัดทิ้ง = cut</td><td>cut an option</td><td><strong>rule out</strong> an option</td></tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>🔥 Academic Phrasal Verb Power List</h2>
+        <table>
+            <tr><th>Phrasal Verb</th><th>Meaning (C1)</th><th>Formal Synonym</th><th>🇹🇭 Thai Notes</th></tr>
+            <tr><td>carry out</td><td>conduct</td><td>perform</td><td>อย่าใช้ "do" กับ research</td></tr>
+            <tr><td>point out</td><td>indicate</td><td>note</td><td>ต้องมี particle เสมอ</td></tr>
+            <tr><td>bring about</td><td>cause</td><td>induce</td><td>เกิดขึ้นจาก (ทำให้เกิด)</td></tr>
+            <tr><td>account for</td><td>explain</td><td>explain</td><td>อย่าสับสนกับ count</td></tr>
+            <tr><td>rule out</td><td>eliminate</td><td>exclude</td><td>ตัดทิ้ง</td></tr>
+            <tr><td>set out</td><td>describe clearly</td><td>outline</td><td>ใช้กับ document/aim</td></tr>
+            <tr><td>put forward</td><td>propose</td><td>suggest</td><td>ไม่ใช่ put off (เลื่อน)</td></tr>
+            <tr><td>fall through</td><td>fail</td><td>collapse</td><td>ล้มเหลวอย่างไม่คาดคิด</td></tr>
+            <tr><td>bear out</td><td>confirm</td><td>corroborate</td><td>ยืนยัน (หลักฐาน)</td></tr>
+            <tr><td>hit upon</td><td>discover suddenly</td><td>stumble on</td><td>ค้นพบโดยบังเอิญ</td></tr>
+            <tr><td>stand by</td><td>maintain (opinion)</td><td>uphold</td><td>ยืนกราน</td></tr>
+            <tr><td>boil down to</td><td>be essentially</td><td>essentially be</td><td>แก่นแท้คือ... (แฝงนัยลดทอน)</td></tr>
+            <tr><td>take on</td><td>accept (challenge)</td><td>undertake</td><td>รับหน้าที่</td></tr>
+            <tr><td>set off</td><td>trigger</td><td>activate</td><td>ทำให้เริ่มต้น</td></tr>
+            <tr><td>go through</td><td>examine carefully</td><td>scrutinise</td><td>พิจารณาละเอียด</td></tr>
+            <tr><td>look into</td><td>investigate</td><td>investigate</td><td>สอบสวน</td></tr>
+            <tr><td>make up</td><td>constitute</td><td>form</td><td>ประกอบเป็น</td></tr>
+            <tr><td>stem from</td><td>originate from</td><td>arise from</td><td>มีสาเหตุจาก</td></tr>
+            <tr><td>draw on</td><td>use (experience)</td><td>utilise</td><td>ใช้ประโยชน์จาก</td></tr>
+            <tr><td>lead to</td><td>result in</td><td>cause</td><td>นำไปสู่</td></tr>
+            <tr><td>hold back</td><td>restrain/hide</td><td>conceal</td><td>ปิดบัง, ยับยั้ง</td></tr>
+            <tr><td>break down</td><td>analyse</td><td>analyse</td><td>จำแนก</td></tr>
+            <tr><td>work out</td><td>calculate/solve</td><td>resolve</td><td>คิดออก, คำนวณ</td></tr>
+            <tr><td>turn out</td><td>prove to be</td><td>transpire</td><td>กลับกลายเป็น</td></tr>
+            <tr><td>end up</td><td>eventually be/do</td><td>ultimately</td><td>ลงเอยด้วย</td></tr>
+            <tr><td>put off</td><td>postpone</td><td>delay</td><td>เลื่อน (อย่าสับสน)</td></tr>
+            <tr><td>go on</td><td>continue</td><td>persist</td><td>ดำเนินต่อไป</td></tr>
+            <tr><td>pick up</td><td>notice/learn</td><td>acquire</td><td>สังเกต/เรียนรู้</td></tr>
+            <tr><td>sum up</td><td>summarise</td><td>summarise</td><td>สรุป</td></tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>🎭 Implicit Meaning & Tone</h2>
+        <p>Phrasal verbs often carry <strong>evaluative tone</strong>—what the author really thinks.</p>
+        <div class="distractor-card">
+            <div class="dist-type"><h4>💬 boil down to</h4> implies oversimplification</div>
+            <div class="dist-type"><h4>💬 fall through</h4> implies disappointment</div>
+            <div class="dist-type"><h4>💬 stand by</h4> implies stubborn loyalty</div>
+            <div class="dist-type"><h4>💬 hit upon</h4> implies accidental discovery</div>
+        </div>
+
+        <h3>The Inference Ladder</h3>
+        <div class="inference-ladder">
+            <div class="ladder-step">1️⃣ Literal meaning</div>
+            <div class="ladder-arrow">→</div>
+            <div class="ladder-step">2️⃣ Context adjustment</div>
+            <div class="ladder-arrow">→</div>
+            <div class="ladder-step">3️⃣ Author’s intention</div>
+        </div>
+        <p><em>Example: “The programme boiled down to a repackaged grammar syllabus.”</em> → Author implies lack of real innovation.</p>
+    </section>
+
+    <section>
+        <h2>🪤 Distractor Types & IDEA Protocol</h2>
+        <div class="distractor-card">
+            <div class="dist-type"><h4>🔺 Too extreme</h4>always, never, completely</div>
+            <div class="dist-type"><h4>🔺 Opposite</h4>reverses text meaning</div>
+            <div class="dist-type"><h4>🔺 Not mentioned</h4>plausible but absent</div>
+            <div class="dist-type"><h4>🔺 Scope shift</h4>specific → general</div>
+            <div class="dist-type"><h4>🔺 Distorted meaning</h4>twists phrasal verb</div>
+            <div class="dist-type"><h4>🔺 True but not answer</h4>doesn't match question</div>
+        </div>
+        <h3>🧠 IDEA Protocol</h3>
+        <div class="idea-flowchart">
+            <div class="idea-step"><strong>I</strong>dentify question type</div>
+            <span class="idea-arrow-symbol">→</span>
+            <div class="idea-step"><strong>D</strong>etect evidence</div>
+            <span class="idea-arrow-symbol">→</span>
+            <div class="idea-step"><strong>E</strong>xamine options</div>
+            <span class="idea-arrow-symbol">→</span>
+            <div class="idea-step"><strong>A</strong>nswer & justify</div>
+        </div>
+    </section>
+
+    <!-- 15-MINUTE READING ACTIVITY -->
+    <section id="reading-activity">
+        <h2>📖 Reading Activity (15 minutes)</h2>
+        <p>Carefully read the passage below. Underline all phrasal verbs and think about their implicit meaning.</p>
+        <div class="timer-box" id="reading-timer">15:00</div>
+        <div class="passage-box">
+            <p>The rise of intensive “fast-track” English programmes has <mark>brought about</mark> a heated debate among educators. Proponents <mark>point out</mark> that such courses can rapidly boost confidence and allow learners to <mark>draw on</mark> limited study time. However, a recent study <mark>carried out</mark> by Chiang Mai University may <mark>bear out</mark> sceptics’ concerns. The research <mark>sets out</mark> to compare fast-track graduates with those from standard bilingual programmes. The results show that any initial gains in fluency <mark>boiled down to</mark> memorised chunks rather than genuine communicative ability. Furthermore, 60% of the fast-track agreements with foreign partners <mark>fell through</mark> within two years, <mark>accounting for</mark> the sudden closures of several well-known language centres. One researcher <mark>stands by</mark> her claim that these programmes often <mark>rule out</mark> deep learning, leaving students unable to <mark>put forward</mark> original ideas in academic settings. She concludes that we should not <mark>put off</mark> a review of the fast-track model any longer.</p>
+        </div>
+        <button class="btn" id="start-quiz-btn">✅ I'm ready – Start Quiz (10 min)</button>
+    </section>
+
+    <!-- QUIZ SECTION (hidden initially) -->
+    <section class="quiz-section" id="quiz-section">
+        <h2>📝 15-Question MCQ Quiz (10 minutes)</h2>
+        <div class="timer-box" id="quiz-timer">10:00</div>
+        <form id="quiz-form">
+            <!-- Questions dynamically injected by JS to keep HTML clean -->
+            <div id="questions-container"></div>
+            <button type="button" class="btn" id="submit-quiz">Submit Quiz & Get Report</button>
+        </form>
+    </section>
+
+    <!-- REPORT PREVIEW (hidden) -->
+    <section id="report-section" style="display:none;">
+        <h2>📊 Your Grading Report</h2>
+        <div class="report-preview" id="report-content"></div>
+        <button class="btn" id="download-report">📥 Download Report (Word .doc)</button>
+    </section>
+    <footer>🎓 You are a C1 scholar. Precision beats guesswork.</footer>
+</div>
+
+<script>
+    // Quiz questions array
+    const questions = [
+        { q: "The phrase “carry out” is closest in meaning to:", opts: ["lift", "perform", "continue", "start"], ans: 1, exp: "“carry out” means to conduct or perform (e.g., carry out a study)." },
+        { q: "Which sentence uses “put off” correctly with a pronoun object?", opts: ["She put off it.", "She put it off.", "She put off.", "She off put."], ans: 1, exp: "With a pronoun object, it must be placed between the verb and particle: put it off." },
+        { q: "Which phrasal verb is intransitive?", opts: ["carry out", "put off", "fall through", "rule out"], ans: 2, exp: "“fall through” has no object; the others are transitive." },
+        { q: "The author uses “boil down to” to suggest that something is:", opts: ["extremely hot", "essentially simple but presented as more", "complicated", "irrelevant"], ans: 1, exp: "“boil down to” implies that the real essence is simpler or less impressive than it appears." },
+        { q: "What can be inferred from “the deal fell through at the last moment”?", opts: ["The deal was successful", "The deal failed unexpectedly", "The deal was postponed", "The deal was impossible from start"], ans: 1, exp: "“fell through” indicates failure, often due to external circumstances." },
+        { q: "“Account for” in academic English means:", opts: ["count money", "explain the reason", "withdraw money", "make up a story"], ans: 1, exp: "“account for” means to explain or be the reason for something." },
+        { q: "Which is a common mistake made by Thai speakers?", opts: ["using “carry out a survey”", "using “point out an error”", "saying “do a survey” instead of “carry out a survey”", "using “put forward a proposal”"], ans: 2, exp: "Thai speakers often incorrectly use “do” instead of the academic phrasal verb “carry out”." },
+        { q: "The IDEA protocol stands for:", opts: ["Identify, Discuss, Evaluate, Answer", "Identify, Detect, Examine, Answer", "Infer, Detect, Eliminate, Assess", "Identify, Detect, Evaluate, Apply"], ans: 1, exp: "IDEA = Identify question type, Detect evidence, Examine options, Answer." },
+        { q: "A distractor that says “always” when the text says “often” is an example of:", opts: ["Not mentioned", "Opposite", "Too extreme", "Scope shift"], ans: 2, exp: "Words like always/never make the statement too extreme." },
+        { q: "In “She stands by her claim,” what does “stands by” imply?", opts: ["physical standing", "she supports it firmly", "she doubts it", "she forgets it"], ans: 1, exp: "“stand by” means to maintain or support an opinion firmly." },
+        { q: "Which phrasal verb means “to propose”?", opts: ["put off", "put forward", "put up", "put through"], ans: 1, exp: "“put forward” means to suggest or propose an idea." },
+        { q: "When the object is a pronoun, you must:", opts: ["place it after the particle", "place it between verb and particle", "it doesn't matter", "use passive voice"], ans: 1, exp: "Pronouns must be inserted between the verb and particle (e.g., put it off)." },
+        { q: "In the reading passage, “the gains boiled down to memorised chunks” implies:", opts: ["students truly mastered English", "only surface memorisation occurred", "memorisation is best", "the study was wrong"], ans: 1, exp: "It suggests that the apparent fluency was just memorised language, not deep ability." },
+        { q: "Which distractor type is when an option sounds plausible but has no evidence in the text?", opts: ["Opposite", "Distorted meaning", "Not mentioned", "Too extreme"], ans: 2, exp: "“Not mentioned” distractors are plausible but unsupported by the passage." },
+        { q: "The inference of scepticism from “so-called fast-track programme” comes from:", opts: ["explicit statement", "tone of the word “so-called”", "a dictionary definition", "the title"], ans: 1, exp: "The phrase “so-called” carries a sceptical tone, implying doubt about the label." }
+    ];
+
+    let readingTimerInterval, quizTimerInterval;
+    let readingSeconds = 15 * 60; // 15 minutes
+    let quizSeconds = 10 * 60;    // 10 minutes
+
+    // Build quiz HTML
+    const container = document.getElementById('questions-container');
+    questions.forEach((q, idx) => {
+        const div = document.createElement('div');
+        div.className = 'mcq-card';
+        let optionsHtml = '';
+        q.opts.forEach((opt, optIdx) => {
+            optionsHtml += `<label><input type="radio" name="q${idx}" value="${optIdx}"> ${String.fromCharCode(65+optIdx)}. ${opt}</label>`;
+        });
+        div.innerHTML = `<h4>${idx+1}. ${q.q}</h4><div class="options">${optionsHtml}</div>`;
+        container.appendChild(div);
+    });
+
+    // Timer functions
+    function updateReadingTimer() {
+        const mins = Math.floor(readingSeconds / 60);
+        const secs = readingSeconds % 60;
+        document.getElementById('reading-timer').textContent = `${mins}:${secs < 10 ? '0' : ''}${secs}`;
+        if (readingSeconds <= 0) {
+            clearInterval(readingTimerInterval);
+            document.getElementById('reading-timer').textContent = "Time's up!";
+        }
+    }
+
+    function startReadingTimer() {
+        updateReadingTimer();
+        readingTimerInterval = setInterval(() => {
+            readingSeconds--;
+            updateReadingTimer();
+            if (readingSeconds <= 0) clearInterval(readingTimerInterval);
+        }, 1000);
+    }
+
+    function updateQuizTimer() {
+        const mins = Math.floor(quizSeconds / 60);
+        const secs = quizSeconds % 60;
+        document.getElementById('quiz-timer').textContent = `${mins}:${secs < 10 ? '0' : ''}${secs}`;
+        if (quizSeconds <= 0) {
+            clearInterval(quizTimerInterval);
+            submitQuiz();
+        }
+    }
+
+    function startQuizTimer() {
+        updateQuizTimer();
+        quizTimerInterval = setInterval(() => {
+            quizSeconds--;
+            updateQuizTimer();
+            if (quizSeconds <= 0) {
+                clearInterval(quizTimerInterval);
+                submitQuiz();
+            }
+        }, 1000);
+    }
+
+    // Start reading timer on load
+    startReadingTimer();
+
+    // Start quiz button
+    document.getElementById('start-quiz-btn').addEventListener('click', () => {
+        clearInterval(readingTimerInterval);
+        document.getElementById('reading-activity').style.display = 'none';
+        document.getElementById('quiz-section').style.display = 'block';
+        document.getElementById('quiz-section').scrollIntoView({ behavior: 'smooth' });
+        startQuizTimer();
+    });
+
+    function submitQuiz() {
+        clearInterval(quizTimerInterval);
+        let score = 0;
+        const userAnswers = [];
+        questions.forEach((q, idx) => {
+            const selected = document.querySelector(`input[name="q${idx}"]:checked`);
+            const userVal = selected ? parseInt(selected.value) : -1;
+            userAnswers.push({ question: q.q, user: userVal, correct: q.ans, explanation: q.exp, options: q.opts });
+            if (userVal === q.ans) score++;
+        });
+
+        // Display report preview
+        const total = questions.length;
+        const percent = Math.round((score/total)*100);
+        let reportHtml = `<div class="score-circle">${percent}%</div>
+            <p style="text-align:center; font-size:1.3rem;"><strong>${score}/${total} correct</strong></p>
+            <table style="margin-top:20px;"><tr><th>#</th><th>Your Answer</th><th>Correct</th><th>Explanation</th></tr>`;
+        userAnswers.forEach((ua, i) => {
+            const userAnsText = ua.user >= 0 ? ua.options[ua.user] : "No answer";
+            const correctAnsText = ua.options[ua.correct];
+            reportHtml += `<tr style="${ua.user === ua.correct ? 'background:#e6ffed;' : 'background:#fff0f0;'}">
+                <td>${i+1}</td><td>${userAnsText}</td><td>${correctAnsText}</td><td>${ua.explanation}</td></tr>`;
+        });
+        reportHtml += '</table>';
+        document.getElementById('report-content').innerHTML = reportHtml;
+        document.getElementById('report-section').style.display = 'block';
+        document.getElementById('quiz-section').style.display = 'none';
+        document.getElementById('report-section').scrollIntoView({ behavior: 'smooth' });
+
+        // Store report data for Word download
+        window.reportData = { score, total, percent, userAnswers };
+    }
+
+    document.getElementById('submit-quiz').addEventListener('click', submitQuiz);
+
+    document.getElementById('download-report').addEventListener('click', () => {
+        if (!window.reportData) return;
+        const { score, total, percent, userAnswers } = window.reportData;
+        let wordHtml = `<html xmlns:o='urn:schemas-microsoft-com:office:office' xmlns:w='urn:schemas-microsoft-com:office:word' xmlns='http://www.w3.org/TR/REC-html40'>
+        <head><meta charset="utf-8"><title>Week 2 Quiz Report</title>
+        <style>body{font-family:'Times New Roman',serif; margin:30px;} h1{color:#1a2a3a;} table{border-collapse:collapse; width:100%;} th,td{border:1px solid #333;padding:8px;text-align:left;} .correct{background:#d4edda;} .wrong{background:#f8d7da;}</style></head>
+        <body>
+        <h1>🎓 C1 Week 2 Grading Report</h1>
+        <p><strong>Score:</strong> ${score}/${total} (${percent}%)</p>
+        <table><tr><th>#</th><th>Question</th><th>Your Answer</th><th>Correct Answer</th><th>Explanation</th></tr>`;
+        userAnswers.forEach((ua, i) => {
+            const rowClass = ua.user === ua.correct ? 'correct' : 'wrong';
+            const userAnsText = ua.user >= 0 ? ua.options[ua.user] : "No answer";
+            const correctAnsText = ua.options[ua.correct];
+            wordHtml += `<tr class="${rowClass}"><td>${i+1}</td><td>${ua.question}</td><td>${userAnsText}</td><td>${correctAnsText}</td><td>${ua.explanation}</td></tr>`;
+        });
+        wordHtml += `</table><p><em>Generated on ${new Date().toLocaleDateString()}</em></p></body></html>`;
+
+        const blob = new Blob([wordHtml], { type: 'application/msword' }); // .doc MIME
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'C1_Week2_Quiz_Report.doc';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+    });
+
+    // Auto-submit if quiz time runs out handled inside setInterval
+</script>
+</body>
+</html>
